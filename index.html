@@ -2972,9 +2972,11 @@
 
   <!-- CONEXIÓN EN TIEMPO REAL CON FIREBASE -->
     <script type="module">
-    import { initializeApp } from "https://gstatic.com";
-    import { getFirestore, doc, setDoc, onSnapshot } from "https://gstatic.com";
-    import { getAuth, signInWithEmailAndPassword, onAuthStateChanged } from "https://gstatic.com";
+     const BASE_URL = "https://gstatic.com";
+    const { initializeApp } = await import(BASE_URL + "firebase-app.js");
+    const { getFirestore, doc, setDoc, onSnapshot } = await import(BASE_URL + "firebase-firestore.js");
+    const { getAuth, signInWithEmailAndPassword, onAuthStateChanged } = await import(BASE_URL + "firebase-auth.js");
+
 
     const firebaseConfig = {
       apiKey: "AIzaSyAHp27LBIeBUWze28sfhJSGbr60vKqGPDI",
